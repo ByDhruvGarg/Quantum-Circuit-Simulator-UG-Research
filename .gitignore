@@ -17,3 +17,7 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+.pytest_cache/
+
+# Smoke-test benchmark output (python -m benchmarks.run_benchmarks --quick)
+benchmarks/results/quick/

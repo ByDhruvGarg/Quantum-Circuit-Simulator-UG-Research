@@ -1,0 +1,10 @@
+# Simulator core
+numpy==2.5.5
+qiskit==2.6.3          # circuit input (QuantumCircuit, transpile) and reference answers
+
+# Benchmarks
+qiskit-aer==0.18.4     # comparison simulators (statevector, stabilizer, MPS)
+matplotlib==3.11.2     # plots
+
+# Tests
+pytest==9.2.0
