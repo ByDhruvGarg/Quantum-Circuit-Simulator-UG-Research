@@ -1,0 +1,93 @@
+
+[qubits] time vs n  (depth=3, n=2..24, repeats=5)
+  n= 2 g=   9  ours=0.0002+-0.0000s  naive=0.0001s  qiskit=0.0004+-0.0001s  aer=0.0009+-0.0002s
+  n= 3 g=  15  ours=0.0003+-0.0000s  naive=0.0003s  qiskit=0.0006+-0.0001s  aer=0.0009+-0.0000s
+  n= 4 g=  21  ours=0.0005+-0.0002s  naive=0.0007s  qiskit=0.0009+-0.0002s  aer=0.0011+-0.0000s
+  n= 5 g=  27  ours=0.0005+-0.0000s  naive=0.0019s  qiskit=0.0012+-0.0005s  aer=0.0018+-0.0002s
+  n= 6 g=  33  ours=0.0009+-0.0003s  naive=0.0084s  qiskit=0.0012+-0.0002s  aer=0.0015+-0.0002s
+  n= 7 g=  39  ours=0.0010+-0.0001s  naive=0.0182s  qiskit=0.0014+-0.0000s  aer=0.0015+-0.0001s
+  n= 8 g=  45  ours=0.0021+-0.0010s  naive=0.0493s  qiskit=0.0013+-0.0001s  aer=0.0014+-0.0002s
+  n= 9 g=  51  ours=0.0016+-0.0011s  naive=0.1218s  qiskit=0.0016+-0.0002s  aer=0.0013+-0.0001s
+  n=10 g=  57  ours=0.0012+-0.0001s  naive=0.3802s  qiskit=0.0020+-0.0005s  aer=0.0014+-0.0002s
+  n=11 g=  63  ours=0.0016+-0.0001s  naive=1.1782s  qiskit=0.0021+-0.0002s  aer=0.0016+-0.0000s
+  n=12 g=  69  ours=0.0022+-0.0001s  naive=-  qiskit=0.0027+-0.0001s  aer=0.0020+-0.0000s
+  n=13 g=  75  ours=0.0037+-0.0001s  naive=-  qiskit=0.0045+-0.0003s  aer=0.0030+-0.0002s
+  n=14 g=  81  ours=0.0086+-0.0003s  naive=-  qiskit=0.0096+-0.0008s  aer=0.0046+-0.0001s
+  n=15 g=  87  ours=0.0186+-0.0009s  naive=-  qiskit=0.0199+-0.0006s  aer=0.0045+-0.0002s
+  n=16 g=  93  ours=0.0843+-0.0012s  naive=-  qiskit=0.0916+-0.0058s  aer=0.0074+-0.0008s
+  n=17 g=  99  ours=0.1748+-0.0047s  naive=-  qiskit=0.1561+-0.0092s  aer=0.0083+-0.0012s
+  n=18 g= 105  ours=0.3187+-0.0129s  naive=-  qiskit=0.3081+-0.0091s  aer=0.0141+-0.0002s
+  n=19 g= 111  ours=0.6713+-0.0201s  naive=-  qiskit=0.6724+-0.0185s  aer=0.0157+-0.0012s
+  n=20 g= 117  ours=1.5512+-0.1120s  naive=-  qiskit=2.4370+-0.0000s  aer=0.0624+-0.0015s
+  n=21 g= 123  ours=4.0346+-0.3769s  naive=-  qiskit=4.6638+-0.0000s  aer=0.0785+-0.0075s
+  n=22 g= 129  ours=7.3009+-0.4629s  naive=-  qiskit=7.8013+-0.0000s  aer=0.2305+-0.0232s
+  n=23 g= 135  ours=15.6305+-1.2221s  naive=-  qiskit=13.6468+-0.0000s  aer=0.3795+-0.0366s
+  n=24 g= 141  ours=31.9213+-2.9097s  naive=-  qiskit=29.9750+-0.0000s  aer=1.0786+-0.0197s
+  per-gate time ~ (2.019 +- 0.013)^n   theory 2^n;  Aer base 1.806;  Aer speed-up at n=24: 29.6x
+
+[depth] time vs gate count  (n=18, repeats=5)
+  depth=  1 g=   35  ours=0.1373+-0.0047s
+  depth=  5 g=  175  ours=0.5661+-0.0324s
+  depth= 10 g=  350  ours=1.0887+-0.0297s
+  depth= 20 g=  700  ours=2.1247+-0.0266s
+  depth= 40 g= 1400  ours=4.4257+-0.1726s
+  depth= 60 g= 2100  ours=8.0968+-0.6553s
+  depth= 80 g= 2800  ours=10.9621+-0.1257s
+  depth=100 g= 3500  ours=13.2196+-0.0813s
+  linear fit: 3.8916 ms/gate, intercept -0.3026s, R^2=0.99482
+
+[memory] peak memory vs n  (n=2..24)
+  n= 2  one state=          64 B  ours=       2,472 B (x38.62)  naive=1,296
+  n= 3  one state=         128 B  ours=       2,608 B (x20.38)  naive=2,192
+  n= 4  one state=         256 B  ours=       3,200 B (x12.50)  naive=5,520
+  n= 5  one state=         512 B  ours=       4,248 B (x8.30)  naive=18,320
+  n= 6  one state=       1,024 B  ours=       6,008 B (x5.87)  naive=68,496
+  n= 7  one state=       2,048 B  ours=       9,312 B (x4.55)  naive=267,152
+  n= 8  one state=       4,096 B  ours=      16,136 B (x3.94)  naive=1,057,680
+  n= 9  one state=       8,192 B  ours=      28,712 B (x3.50)  naive=4,211,600
+  n=10  one state=      16,384 B  ours=      53,696 B (x3.28)  naive=16,810,896
+  n=11  one state=      32,768 B  ours=     103,176 B (x3.15)  naive=67,175,312
+  n=12  one state=      65,536 B  ours=     201,904 B (x3.08)  naive=
+  n=13  one state=     131,072 B  ours=     398,664 B (x3.04)  naive=
+  n=14  one state=     262,144 B  ours=     792,168 B (x3.02)  naive=
+  n=15  one state=     524,288 B  ours=   1,579,048 B (x3.01)  naive=
+  n=16  one state=   1,048,576 B  ours=   3,152,336 B (x3.01)  naive=
+  n=17  one state=   2,097,152 B  ours=   6,298,192 B (x3.00)  naive=
+  n=18  one state=   4,194,304 B  ours=  12,590,128 B (x3.00)  naive=
+  n=19  one state=   8,388,608 B  ours=  25,173,472 B (x3.00)  naive=
+  n=20  one state=  16,777,216 B  ours=  50,339,600 B (x3.00)  naive=
+  n=21  one state=  33,554,432 B  ours= 100,671,552 B (x3.00)  naive=
+  n=22  one state=  67,108,864 B  ours= 201,335,152 B (x3.00)  naive=
+  n=23  one state= 134,217,728 B  ours= 402,662,048 B (x3.00)  naive=
+  n=24  one state= 268,435,456 B  ours= 805,315,536 B (x3.00)  naive=
+
+[accuracy] 200 random circuits, n=1..10, depth 5..30
+  max |amp error| = 2.44e-15   median = 4.46e-16
+  max infidelity  = 3.02e-14   max |norm-1| = 5.66e-15
+
+[beyond] GHZ(n): ours vs Aer stabilizer vs Aer MPS
+  ours  n=   2  0.0000+-0.0000s
+  ours  n=   4  0.0000+-0.0000s
+  ours  n=   8  0.0001+-0.0000s
+  ours  n=  12  0.0005+-0.0001s
+  ours  n=  16  0.0153+-0.0006s
+  ours  n=  20  0.2856+-0.0120s
+  ours  n=  24  5.3482+-0.2242s
+  aer   n=  10  stabilizer: export=0.0311s measure-only=0.0064s internal=0.0055s | mps: export=0.0036s measure-only=0.0012s internal=0.0007s
+  aer   n=  50  stabilizer: export=0.0044s measure-only=0.0019s internal=0.0003s | mps: export=0.0019s measure-only=0.0023s internal=0.0008s
+  aer   n= 100  stabilizer: export=0.0185s measure-only=0.0036s internal=0.0007s | mps: export=0.0033s measure-only=0.0042s internal=0.0016s
+  aer   n= 250  stabilizer: export=0.2875s measure-only=0.0075s internal=0.0025s | mps: export=0.0053s measure-only=0.0072s internal=0.0032s
+  aer   n= 500  stabilizer: export=3.3966s measure-only=0.0358s internal=0.0171s | mps: export=0.0141s measure-only=0.0171s internal=0.0072s
+  aer   n=1000  stabilizer: export=71.2737s measure-only=0.1617s internal=0.1391s | mps: export=0.0261s measure-only=0.0543s internal=0.0247s
+
+[mps] random layered circuits, n=16: ours vs Aer MPS vs Aer statevector
+  depth=  1  ours=0.0369+-0.0008s  aer_mps=0.0016+-0.0003s  aer_sv=0.0039+-0.0006s
+  depth=  2  ours=0.0841+-0.0015s  aer_mps=0.0031+-0.0003s  aer_sv=0.0067+-0.0001s
+  depth=  4  ours=0.1576+-0.0062s  aer_mps=0.0096+-0.0004s  aer_sv=0.0160+-0.0017s
+  depth=  6  ours=0.2622+-0.0046s  aer_mps=0.0860+-0.0022s  aer_sv=0.0202+-0.0007s
+  depth=  8  ours=0.3156+-0.0057s  aer_mps=1.5916+-0.0281s  aer_sv=0.0201+-0.0004s
+  depth= 12  ours=0.4388+-0.0064s  aer_mps=7.3478+-0.0276s  aer_sv=0.0315+-0.0027s
+  depth= 16  ours=0.6325+-0.0194s  aer_mps=12.5173+-0.6473s  aer_sv=0.0325+-0.0026s
+  depth= 20  ours=0.5820+-0.0198s  aer_mps=16.5970+-2.4195s  aer_sv=0.0531+-0.0042s
+
+Results written to C:\Dhruv\Programs\byDhruvGarg\Research\Quantum Circuit Simulator\benchmarks\results
